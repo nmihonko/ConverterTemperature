@@ -6,13 +6,14 @@ public class Main {
         System.out.println("Converter App.");
         System.out.println("App for temperature converting");
 
-        double fahrenheit = 34;
-        double celsius = convFahrenheitToCelsius(fahrenheit);
+        double celsius = 25;
 
-        System.out.println(String.format("Temperature: %.2fF = %.2fC", fahrenheit, celsius));
+        double fahrenheit = convCelsiusToFahrenheit(celsius);
+
+        System.out.println(String.format("Temperature: %.2fC = %.2fF", celsius, fahrenheit));
     }
 
-    private static double convFahrenheitToCelsius(double fahrenheit) {
-        return (fahrenheit - 32) * 5 / 9;
+    private static double convCelsiusToFahrenheit(double celsius) {
+        return (celsius * 9 / 5) + 32;
     }
 }
