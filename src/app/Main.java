@@ -1,7 +1,7 @@
 package app;
 
 public class Main {
-
+    private static final double CONV_CLS = 32;
     static void main(String[] args) {
         System.out.println("Converter App.");
         System.out.println("App for temperature converting");
@@ -17,10 +17,10 @@ public class Main {
     }
 
     private static double convFahrenheitToCelsius(double fahrenheit) {
-        return (fahrenheit - 32) * 5 / 9;
+        return (fahrenheit - CONV_CLS) * 5 / 9;
     }
 
     private static double convCelsiusToFahrenheit(double celsius) {
-        return (celsius * 9 / 5) + 32;
+        return (celsius * 9 / 5) + CONV_CLS;
     }
 }
